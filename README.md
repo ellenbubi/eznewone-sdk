@@ -24,7 +24,7 @@ runs inline; `A`-series models need your own Groq key in `X-Upstream-Key`
 ## MCP server
 
 The gateway also speaks MCP over Streamable HTTP (`POST /mcp`):
-`initialize` / `tools/list` are open; `tools/call` uses the same `ezn_` key.
+uses the same `ezn_` key (see the agent guide for headers).
 Tools: `list_models`, `get_credits`, `get_usage`, `chat_echo`, `chat_byok_relay`,
 `gateway_status`, `gateway_health`, `revoke_key`. Agent guide:
 https://eznewone.com/agents · machine-readable brief: https://eznewone.com/llms-full.txt
